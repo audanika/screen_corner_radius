@@ -4,7 +4,7 @@ version: 3.0.0
 repository: https://github.com/ivangalkindeveloper/screen_corner_radius
 
 environment:
-  sdk: ^3.9.2
+  sdk: ">=3.14.0 <4.0.0"
   # The iOS plugin ships exclusively as a Swift Package, which requires
   # Swift Package Manager support in the consuming Flutter app.
   flutter: '>=3.44.0'
